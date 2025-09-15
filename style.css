@@ -1,0 +1,150 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #fbfbfb;
+    color: #333;
+    line-height: 1.4;
+}
+
+.resume-container {
+    max-width: 800px;
+    margin: 20px auto;
+    background-color: #fff;
+    padding: 40px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.header {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 40px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #000;
+}
+
+.profile-section {
+    margin-right: 20px;
+}
+
+.profile-photo {
+    width: 120px;
+    height: 150px;
+    object-fit: cover;
+    border: 2px solid #000;
+    border-radius: 4px;
+}
+
+.contact-info {
+    flex: 1;
+}
+
+.contact-info h1 {
+    font-size: 28px;
+    font-weight: 700;
+    margin: 0 0 10px 0;
+    color: #000;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.contact-item {
+    margin: 5px 0;
+    font-size: 14px;
+    font-weight: 400;
+    color: #333;
+}
+
+.contact-item strong {
+    color: #000;
+}
+
+.section {
+    margin-bottom: 30px;
+}
+
+.section-title {
+    font-size: 18px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin: 0 0 5px 0;
+    color: #000;
+    letter-spacing: 1px;
+}
+
+.section-line {
+    height: 2px;
+    background-color: #000;
+    margin-bottom: 15px;
+}
+
+.section-content {
+    font-size: 14px;
+    margin: 0;
+    text-align: justify;
+    color: #333;
+}
+
+.experience-item, .education-item {
+    margin-bottom: 15px;
+}
+
+.company-name, .degree {
+    font-size: 16px;
+    font-weight: 500;
+    margin: 0 0 5px 0;
+    color: #000;
+}
+
+.location, .institution {
+    font-size: 14px;
+    font-style: italic;
+    margin: 0 0 10px 0;
+    color: #666;
+}
+
+.experience-list, .courses-list, .skills-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.experience-list li, .courses-list li, .skills-list li {
+    font-size: 14px;
+    margin-bottom: 5px;
+    color: #333;
+    padding-left: 5px;
+}
+
+@media print {
+    body {
+        background-color: #fff;
+    }
+    .resume-container {
+        box-shadow: none;
+        padding: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    .resume-container {
+        padding: 20px;
+        margin: 10px;
+    }
+    .header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .profile-section {
+        margin-right: 0;
+        margin-bottom: 15px;
+    }
+    .contact-info h1 {
+        font-size: 24px;
+    }
+}
